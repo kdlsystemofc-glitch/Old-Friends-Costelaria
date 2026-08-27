@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oldfriendscostelaria.com.br/sitemap.xml
